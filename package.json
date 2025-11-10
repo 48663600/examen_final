@@ -1,0 +1,21 @@
+{
+  "name": "restaurant-reservations-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sistema de reservas de restaurante con NestJS y React",
+  "workspaces": ["apps/backend", "apps/frontend"],
+  "scripts": {
+    "postinstall": "husky install",
+    "lint": "npm run lint -w apps/backend && npm run lint -w apps/frontend",
+    "format": "npm run format -w apps/backend && npm run format -w apps/frontend",
+    "seed": "npm run seed -w apps/backend",
+    "test": "npm run test -w apps/backend",
+    "test:e2e": "npm run test:e2e -w apps/backend",
+    "print:entrega": "node scripts/print-entrega.mjs"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "marked": "^14.1.2",
+    "puppeteer": "^23.7.0"
+  }
+}

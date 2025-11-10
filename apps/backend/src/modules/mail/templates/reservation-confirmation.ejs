@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="es">
+  <body style="font-family: Arial, sans-serif; color: #0f172a;">
+    <h2>Reserva confirmada</h2>
+    <p>Hola <strong><%= reservation.customer.fullName %></strong>,</p>
+    <p>Tu reserva para la mesa <strong><%= reservation.table.number %></strong> ha sido confirmada.</p>
+    <p>
+      Inicio: <%= reservation.startsAt.toString() %><br />
+      Fin: <%= reservation.endsAt.toString() %><br />
+      Personas: <%= reservation.partySize %>
+    </p>
+    <p>Te esperamos pronto.</p>
+  </body>
+</html>

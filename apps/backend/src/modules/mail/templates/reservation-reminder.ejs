@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="es">
+  <body style="font-family: Arial, sans-serif; color: #0f172a;">
+    <h2>Recordatorio de reserva</h2>
+    <p>Hola <strong><%= reservation.customer.fullName %></strong>,</p>
+    <p>Tu reserva inicia el <%= reservation.startsAt.toString() %>.</p>
+    <p>Este mensaje se envio <%= hoursBefore %> horas antes del inicio.</p>
+  </body>
+</html>
